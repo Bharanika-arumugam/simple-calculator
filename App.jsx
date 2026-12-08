@@ -21,7 +21,7 @@ function App() {
 
   };
 
-  // Operator Input
+  
   const handleOperator = (op) => {
 
     if (display === "Error") return;
