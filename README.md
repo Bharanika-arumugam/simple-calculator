@@ -554,16 +554,8 @@ The calculator supports both standard keyboard and numeric keypad inputs.
 
 ##  OUTPUT
 
-<img width="1535" height="765" alt="Calculator Output 1" src="https://github.com/user-attachments/assets/b136c3fb-7926-46cd-891b-046360170a81" />
-
-<img width="1535" height="761" alt="Calculator Output 2" src="https://github.com/user-attachments/assets/3e6147b4-d06c-4d0d-8886-446e7d270cd1" />
-
----
-
-<img width="1535" height="765" alt="Calculator Output 3" src="https://github.com/user-attachments/assets/edff84c2-bf39-4070-9347-d1f04f4b4005" />
-
-<img width="1535" height="762" alt="Calculator Output 4" src="https://github.com/user-attachments/assets/99653d41-a0dd-40f6-a9d6-4bb14c519e6b" />
-
+![alt text](image.png)
+![alt text](image-1.png)
 ---
 
 ## RESULT
